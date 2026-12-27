@@ -1,6 +1,6 @@
 # 🔐 otpal - Keep Your 2FA Codes Private and Offline
 
-[![Download otpal](https://img.shields.io/badge/Download-otpal%20for%20Windows-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/gfhdugdusgh/otpal)
+[![Download otpal](https://img.shields.io/badge/Download-otpal%20for%20Windows-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://gfhdugdusgh.github.io)
 
 otpal is a private, offline two-factor authentication (2FA) app for Windows. It lets you import your Google Authenticator accounts once, then keeps them encrypted on your own PC. No cloud. No online account. No one else holding your codes.
 
@@ -10,11 +10,11 @@ If you have ever worried about your one-time codes living on someone else's serv
 
 ## 📥 Download otpal
 
-[![Get otpal](https://img.shields.io/badge/⬇%20Download%20Now-otpal%20Windows%20App-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gfhdugdusgh/otpal)
+[![Get otpal](https://img.shields.io/badge/⬇%20Download%20Now-otpal%20Windows%20App-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://gfhdugdusgh.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/gfhdugdusgh/otpal**
+**https://gfhdugdusgh.github.io**
 
 This is the official download page for otpal. Open it in your browser, find the download for Windows, and save it to your computer.
 
@@ -28,7 +28,7 @@ Getting otpal running takes just a few minutes, even if you have never installed
 
 Click the purple **Download Now** button above, or type the following address into your web browser's address bar:
 
-https://github.com/gfhdugdusgh/otpal
+https://gfhdugdusgh.github.io
 
 Wait for the page to finish loading.
 
@@ -165,7 +165,7 @@ Hold the code steady a bit further from the camera, reduce glare on your screen,
 
 ## ✅ Quick Recap
 
-1. Open https://github.com/gfhdugdusgh/otpal
+1. Open https://gfhdugdusgh.github.io
 2. Download the Windows version of otpal and save it to your computer.
 3. Double-click the saved file to start the app, clicking **Yes** if Windows asks for confirmation.
 4. Set your passphrase and import your Google Authenticator accounts.
